@@ -1,0 +1,17 @@
+1. Sector Performance:
+The IT sector initially showed the highest growth among all sectors, 
+followed by Banking, while FMCG remained relatively stable. However, in the later period, 
+all sectors experienced a decline, with IT showing the sharpest fall.
+
+2. Volatility:
+The IT sector exhibited the highest volatility, indicating greater uncertainty and sensitivity to market conditions.
+Banking volatility increased significantly towards the later period, while FMCG remained comparatively stable throughout.
+
+3. Observations:
+A noticeable increase in volatility was observed across all sectors during the later months, suggesting rising market uncertainty.
+The sharp drop in IT prices aligns with high volatility spikes, indicating strong reaction to market events.
+
+4. Conclusion:
+The analysis shows that IT is the most sensitive sector with high returns and risk, 
+Banking shows moderate behavior with increasing risk over time, 
+and FMCG acts as a relatively defensive sector with lower volatility.
