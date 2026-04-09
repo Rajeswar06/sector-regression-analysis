@@ -1,0 +1,17 @@
+1. Model:
+Sector returns were modeled as a function of market returns using linear regression.
+
+2. Sensitivity Comparison:
+The banking sector shows the highest sensitivity to market movements with a coefficient of approximately 1.13,
+indicating amplified response to market changes. FMCG and IT sectors have lower coefficients (~0.69),
+suggesting relatively lower sensitivity.
+
+3. Explanatory Power:
+The banking sector has a high R-squared (~0.87), indicating strong dependence on market movements. 
+FMCG shows moderate explanatory power (~0.41), while IT shows relatively lower dependence (~0.18), 
+suggesting other factors influence IT sector movements.
+
+4. Conclusion:
+Banking is highly market-driven and carries higher systematic risk. 
+FMCG behaves more defensively with moderate linkage, while IT shows weaker dependence on domestic market movements, 
+indicating sector-specific or external influences.

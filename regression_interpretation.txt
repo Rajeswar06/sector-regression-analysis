@@ -1,0 +1,15 @@
+1. Model:
+Sector returns (Banking) were modeled as a function of market returns using linear regression.
+
+2. Coefficient:
+The coefficient of the market variable is approximately 1.13, 
+indicating that the banking sector is more sensitive to market movements. 
+A 1% change in market returns leads to approximately a 1.13% change in banking returns.
+
+3. R-squared:
+The R-squared value is around 0.87, suggesting that a large portion of the variation in
+banking sector returns is explained by market movements.
+
+4. Conclusion:
+The banking sector shows strong dependence on overall market performance
+and exhibits higher sensitivity, indicating higher systematic risk.

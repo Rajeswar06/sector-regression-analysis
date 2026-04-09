@@ -1,22 +1,26 @@
-# Sector Rotation Analysis (NIFTY Sectors)
+# Sector Regression Analysis (Financial Econometrics)
 
 ## Objective
-To analyze sector performance and volatility across NIFTY Bank, IT, and FMCG.
+To analyze the relationship between sector returns and market returns using regression.
+
+## Data
+- Source: Yahoo Finance (yfinance)
+- Period: Oct 2025 – Apr 2026
 
 ## Methodology
-- Collected data using Python (yfinance)
 - Computed daily returns
-- Calculated rolling volatility (7-day)
-- Compared sector performance using normalized prices
+- Performed linear regression:
+  Sector Return = a + b × Market Return
 
 ## Key Findings
-- IT sector showed highest volatility and sharp movements
-- Banking sector showed increasing volatility over time
-- FMCG remained relatively stable (defensive behavior)
+- Banking sector shows highest sensitivity to market (high coefficient)
+- FMCG shows moderate dependence
+- IT shows lower dependence on market movements
 
 ## Tools Used
-- Python (pandas, matplotlib, yfinance)
+- Python (pandas, statsmodels, yfinance)
 
 ## Files
 - sector_analysis.py
-- interpretation.txt
+- regression_interpretation.txt
+- final_regression_summary.txt

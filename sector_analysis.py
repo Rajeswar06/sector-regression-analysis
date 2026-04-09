@@ -39,3 +39,47 @@ summary = pd.DataFrame({
 })
 
 print(summary)
+
+market = yf.download("^NSEI", start="2025-10-01", end="2026-04-01")["Close"]
+
+market = market.dropna()
+
+print(market.head())
+
+market_returns = market.pct_change().dropna()
+
+print(market_returns.head())
+
+# Combine sector returns + market returns
+combined = returns.copy()
+combined["Market"] = market_returns
+
+# Drop any mismatch rows
+combined = combined.dropna()
+
+print(combined.head())
+
+import statsmodels.api as sm
+
+# Choose one sector (start with Banking)
+Y = combined["^NSEBANK"]
+X = combined["Market"]
+
+# Add constant (intercept)
+X = sm.add_constant(X)
+
+# Run regression
+model = sm.OLS(Y, X).fit()
+
+print(model.summary())
+
+for sector in ["^CNXIT", "^CNXFMCG"]:
+    Y = combined[sector]
+    X = combined["Market"]
+    
+    X = sm.add_constant(X)
+    
+    model = sm.OLS(Y, X).fit()
+    
+    print("\n\n===== Regression for", sector, "=====")
+    print(model.summary())
