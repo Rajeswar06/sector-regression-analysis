@@ -10,12 +10,13 @@ To analyze the relationship between sector returns and market returns using regr
 ## Methodology
 - Computed daily returns
 - Performed linear regression:
-  Sector Return = a + b × Market Return
+ Sector Return = α + β × Market Return
 
 ## Key Findings
 - Banking sector shows highest sensitivity to market (high coefficient)
 - FMCG shows moderate dependence
 - IT shows lower dependence on market movements
+- Banking sector exhibits highest systematic risk (beta > 1)
 
 ## Tools Used
 - Python (pandas, statsmodels, yfinance)
